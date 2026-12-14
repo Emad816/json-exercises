@@ -1,0 +1,15 @@
+{
+  "firstName": "Nader",
+  "age": 24,
+  "city": "NYC",
+  "likesCoffee": true,
+  "favoriteMovies": ["Scarface, The running man, Man of steel"],
+  "pet": [
+    {
+      "name": "lucia",
+      "animal": "Cat",
+      "age": 2,
+      "vaccinated": true
+    }
+  ]
+}
