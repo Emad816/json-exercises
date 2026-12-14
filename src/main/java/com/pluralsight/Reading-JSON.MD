@@ -34,6 +34,7 @@
 
 * Q9) Who shares the same address? Why might that be?
   * SpongeBob SquarePants & Gary the Snail They live in the same address
+  * Mr. Krabs & Pearl Krabs They live in the same address
 
 
 * Q10) What is Patrick Star's second interest?
